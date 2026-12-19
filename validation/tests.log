@@ -1,0 +1,19 @@
+test_citations_cannot_cross_competitor_or_invent_claims (test_market_research.ResearchTests.test_citations_cannot_cross_competitor_or_invent_claims) ... ok
+test_cli_live_refuses_without_key_access (test_market_research.ResearchTests.test_cli_live_refuses_without_key_access) ... ok
+test_existing_citation_does_not_authorize_new_text (test_market_research.ResearchTests.test_existing_citation_does_not_authorize_new_text) ... ok
+test_fake_timeout_retries_only_once (test_market_research.ResearchTests.test_fake_timeout_retries_only_once) ... ok
+test_global_budget_prevents_extra_searches (test_market_research.ResearchTests.test_global_budget_prevents_extra_searches) ... ok
+test_injection_content_never_changes_capabilities (test_market_research.ResearchTests.test_injection_content_never_changes_capabilities) ... ok
+test_labeled_evaluation_cases (test_market_research.ResearchTests.test_labeled_evaluation_cases) ... ok
+test_malformed_vendor_response_rejected (test_market_research.ResearchTests.test_malformed_vendor_response_rejected) ... ok
+test_persistent_timeout_is_unknown_not_success (test_market_research.ResearchTests.test_persistent_timeout_is_unknown_not_success) ... ok
+test_results_are_deterministic_and_scripts_detached (test_market_research.ResearchTests.test_results_are_deterministic_and_scripts_detached) ... ok
+test_stale_unknown_and_future_dates_are_not_current_claims (test_market_research.ResearchTests.test_stale_unknown_and_future_dates_are_not_current_claims) ... ok
+test_three_competitors_have_separate_bound_evidence (test_market_research.ResearchTests.test_three_competitors_have_separate_bound_evidence) ... ok
+test_unknown_and_duplicate_competitor_queue_is_rejected (test_market_research.ResearchTests.test_unknown_and_duplicate_competitor_queue_is_rejected) ... ok
+test_urls_are_safe_provenance_only_not_network_tools (test_market_research.ResearchTests.test_urls_are_safe_provenance_only_not_network_tools) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.013s
+
+OK

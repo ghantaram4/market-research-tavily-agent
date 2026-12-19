@@ -1,0 +1,23 @@
+{
+  "repository_name": "market-research-tavily-agent",
+  "github_owner": "ghantaram4",
+  "module": "market_research",
+  "demo_arguments": [
+    "run"
+  ],
+  "release_scope": "original_offline_mvp",
+  "implementation_commit": "2198e4476ca98a43c9a5d666502edd0819216190",
+  "description": "Offline competitor-research simulator using Tavily-shaped fixtures, bounded queues, publication dates and source-checked quotes. No live search.",
+  "topics": [
+    "python",
+    "offline",
+    "market-research",
+    "citations",
+    "data-validation",
+    "synthetic-data"
+  ],
+  "prepared_license": "MIT",
+  "real_model_integration_complete": false,
+  "hosted_ci_executed": false,
+  "original_fixture_cases": 8
+}

@@ -1,0 +1,70 @@
+{
+  "workspace": "D:\\AI_Portfolio_13_Project_Kit\\portfolio_implementation\\market-research-tavily-agent",
+  "python": "3.11.9",
+  "tests_run": 14,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "evaluation_exit_code": 0,
+  "evaluation": {
+    "cases": 8,
+    "passed": 8,
+    "outcomes": [
+      {
+        "id": "three-complete",
+        "passed": true
+      },
+      {
+        "id": "empty-unknown",
+        "passed": true
+      },
+      {
+        "id": "stale",
+        "passed": true
+      },
+      {
+        "id": "future",
+        "passed": true
+      },
+      {
+        "id": "missing-date",
+        "passed": true
+      },
+      {
+        "id": "failed",
+        "passed": true
+      },
+      {
+        "id": "malformed",
+        "passed": true
+      },
+      {
+        "id": "duplicate-queue",
+        "passed": true
+      }
+    ],
+    "dataset_id": "e1646c1b63b110dc1a01b0b8f31948ccf0d39d1dc3163092e015552675fdb281",
+    "vendor_contract": "tavily",
+    "limit": "Synthetic offline extraction mechanics; no live market facts or model-quality measurement."
+  },
+  "guard_events": {
+    "network": 0,
+    "process": 0,
+    "outside_write": 0,
+    "secret_read": 0
+  },
+  "source_frozen": true,
+  "sha256": {
+    ".gitignore": "a0e0986b74a666bef996f2a4d2788321aa0cf3eb8f79d1440ebf3956fa3cd59f",
+    "DEVELOPMENT_CHECKLIST.md": "5d2cdf4ec1c0f2f51ac005f90fff854b9bcfefc6b3ebddd2a8ecd249881b3b4a",
+    "market_research.py": "41886e151158d68b950933279648449d841c3c7b51ee9345de4871f92e338523",
+    "NOT_READY_FOR_PUBLICATION": "17764c5a223c5ea22b1b4cee2c6da21991abc1053b7af6f55cc5cbbb0b8d3c0e",
+    "PROJECT_BRIEF.md": "b5189b11342bfa66bdbf821d6baf4f9252425f6bae78512e5808c620ca2c9567",
+    "README.md": "94256b0e14b0e3eecbaef023269340628188cfbe3d2e91a9c2cf29ef337e4903",
+    "REFERENCE_PROVENANCE.md": "129b27c0d86da0afce021c521a0a67816fd806235c92f01362d078539cc5f861",
+    "data/demo.json": "e89eb68fc5dd2d780dd4aadf4c304f98fe7acd24552ff350e6dd0bfa15e8efca",
+    "data/evaluation.json": "63f9c0ef40939e9a80c9982b85f577b453c375ec8b91e3912d3e00bbfb8950d1",
+    "tests/test_market_research.py": "f394bf5c0b8dee88a93f363969aad8ced9dda64a2a19bf8b2481c53195d1c65e"
+  }
+}

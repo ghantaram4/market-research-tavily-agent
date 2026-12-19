@@ -1,0 +1,87 @@
+{
+  "competitors": [
+    "Acorn",
+    "Beacon",
+    "Cobalt"
+  ],
+  "responses": {
+    "Acorn": {
+      "web": [
+        {
+          "results": [
+            {
+              "title": "Acorn fictional web",
+              "url": "https://example.test/acorn/web",
+              "content": "Acorn offers a fictional web audit workflow.",
+              "published_date": "2026-11-20"
+            }
+          ]
+        }
+      ],
+      "news_intent": [
+        {
+          "results": [
+            {
+              "title": "Acorn fictional news_intent",
+              "url": "https://example.test/acorn/news_intent",
+              "content": "Acorn offers a fictional news_intent audit workflow.",
+              "published_date": "2026-11-20"
+            }
+          ]
+        }
+      ]
+    },
+    "Beacon": {
+      "web": [
+        {
+          "results": [
+            {
+              "title": "Beacon fictional web",
+              "url": "https://example.test/beacon/web",
+              "content": "Beacon offers a fictional web audit workflow.",
+              "published_date": "2026-11-20"
+            }
+          ]
+        }
+      ],
+      "news_intent": [
+        {
+          "results": [
+            {
+              "title": "Beacon fictional news_intent",
+              "url": "https://example.test/beacon/news_intent",
+              "content": "Beacon offers a fictional news_intent audit workflow.",
+              "published_date": "2026-11-20"
+            }
+          ]
+        }
+      ]
+    },
+    "Cobalt": {
+      "web": [
+        {
+          "results": [
+            {
+              "title": "Cobalt fictional web",
+              "url": "https://example.test/cobalt/web",
+              "content": "Cobalt offers a fictional web audit workflow.",
+              "published_date": "2026-11-20"
+            }
+          ]
+        }
+      ],
+      "news_intent": [
+        {
+          "results": [
+            {
+              "title": "Cobalt fictional news_intent",
+              "url": "https://example.test/cobalt/news_intent",
+              "content": "Cobalt offers a fictional news_intent audit workflow.",
+              "published_date": "2026-11-20"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

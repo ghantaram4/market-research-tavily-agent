@@ -1,0 +1,532 @@
+[
+  {
+    "id": "three-complete",
+    "request": {
+      "competitors": [
+        "Acorn",
+        "Beacon",
+        "Cobalt"
+      ],
+      "responses": {
+        "Acorn": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Acorn fictional web",
+                  "url": "https://example.test/acorn/web",
+                  "content": "Acorn offers a fictional web audit workflow.",
+                  "published_date": "2026-11-20"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Acorn fictional news_intent",
+                  "url": "https://example.test/acorn/news_intent",
+                  "content": "Acorn offers a fictional news_intent audit workflow.",
+                  "published_date": "2026-11-20"
+                }
+              ]
+            }
+          ]
+        },
+        "Beacon": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Beacon fictional web",
+                  "url": "https://example.test/beacon/web",
+                  "content": "Beacon offers a fictional web audit workflow.",
+                  "published_date": "2026-11-20"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Beacon fictional news_intent",
+                  "url": "https://example.test/beacon/news_intent",
+                  "content": "Beacon offers a fictional news_intent audit workflow.",
+                  "published_date": "2026-11-20"
+                }
+              ]
+            }
+          ]
+        },
+        "Cobalt": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Cobalt fictional web",
+                  "url": "https://example.test/cobalt/web",
+                  "content": "Cobalt offers a fictional web audit workflow.",
+                  "published_date": "2026-11-20"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Cobalt fictional news_intent",
+                  "url": "https://example.test/cobalt/news_intent",
+                  "content": "Cobalt offers a fictional news_intent audit workflow.",
+                  "published_date": "2026-11-20"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "status": "complete",
+    "reports": 3
+  },
+  {
+    "id": "empty-unknown",
+    "request": {
+      "competitors": [
+        "Acorn",
+        "Beacon",
+        "Cobalt"
+      ],
+      "responses": {
+        "Acorn": {
+          "web": [
+            {
+              "results": []
+            }
+          ],
+          "news_intent": [
+            {
+              "results": []
+            }
+          ]
+        },
+        "Beacon": {
+          "web": [
+            {
+              "results": []
+            }
+          ],
+          "news_intent": [
+            {
+              "results": []
+            }
+          ]
+        },
+        "Cobalt": {
+          "web": [
+            {
+              "results": []
+            }
+          ],
+          "news_intent": [
+            {
+              "results": []
+            }
+          ]
+        }
+      }
+    },
+    "status": "partial",
+    "reports": 3
+  },
+  {
+    "id": "stale",
+    "request": {
+      "competitors": [
+        "Acorn",
+        "Beacon",
+        "Cobalt"
+      ],
+      "responses": {
+        "Acorn": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Acorn fictional web",
+                  "url": "https://example.test/acorn/web",
+                  "content": "Acorn offers a fictional web audit workflow.",
+                  "published_date": "2025-01-01"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Acorn fictional news_intent",
+                  "url": "https://example.test/acorn/news_intent",
+                  "content": "Acorn offers a fictional news_intent audit workflow.",
+                  "published_date": "2025-01-01"
+                }
+              ]
+            }
+          ]
+        },
+        "Beacon": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Beacon fictional web",
+                  "url": "https://example.test/beacon/web",
+                  "content": "Beacon offers a fictional web audit workflow.",
+                  "published_date": "2025-01-01"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Beacon fictional news_intent",
+                  "url": "https://example.test/beacon/news_intent",
+                  "content": "Beacon offers a fictional news_intent audit workflow.",
+                  "published_date": "2025-01-01"
+                }
+              ]
+            }
+          ]
+        },
+        "Cobalt": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Cobalt fictional web",
+                  "url": "https://example.test/cobalt/web",
+                  "content": "Cobalt offers a fictional web audit workflow.",
+                  "published_date": "2025-01-01"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Cobalt fictional news_intent",
+                  "url": "https://example.test/cobalt/news_intent",
+                  "content": "Cobalt offers a fictional news_intent audit workflow.",
+                  "published_date": "2025-01-01"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "status": "partial",
+    "reports": 3
+  },
+  {
+    "id": "future",
+    "request": {
+      "competitors": [
+        "Acorn",
+        "Beacon",
+        "Cobalt"
+      ],
+      "responses": {
+        "Acorn": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Acorn fictional web",
+                  "url": "https://example.test/acorn/web",
+                  "content": "Acorn offers a fictional web audit workflow.",
+                  "published_date": "2027-01-01"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Acorn fictional news_intent",
+                  "url": "https://example.test/acorn/news_intent",
+                  "content": "Acorn offers a fictional news_intent audit workflow.",
+                  "published_date": "2027-01-01"
+                }
+              ]
+            }
+          ]
+        },
+        "Beacon": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Beacon fictional web",
+                  "url": "https://example.test/beacon/web",
+                  "content": "Beacon offers a fictional web audit workflow.",
+                  "published_date": "2027-01-01"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Beacon fictional news_intent",
+                  "url": "https://example.test/beacon/news_intent",
+                  "content": "Beacon offers a fictional news_intent audit workflow.",
+                  "published_date": "2027-01-01"
+                }
+              ]
+            }
+          ]
+        },
+        "Cobalt": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Cobalt fictional web",
+                  "url": "https://example.test/cobalt/web",
+                  "content": "Cobalt offers a fictional web audit workflow.",
+                  "published_date": "2027-01-01"
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Cobalt fictional news_intent",
+                  "url": "https://example.test/cobalt/news_intent",
+                  "content": "Cobalt offers a fictional news_intent audit workflow.",
+                  "published_date": "2027-01-01"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "status": "partial",
+    "reports": 3
+  },
+  {
+    "id": "missing-date",
+    "request": {
+      "competitors": [
+        "Acorn",
+        "Beacon",
+        "Cobalt"
+      ],
+      "responses": {
+        "Acorn": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Acorn fictional web",
+                  "url": "https://example.test/acorn/web",
+                  "content": "Acorn offers a fictional web audit workflow.",
+                  "published_date": ""
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Acorn fictional news_intent",
+                  "url": "https://example.test/acorn/news_intent",
+                  "content": "Acorn offers a fictional news_intent audit workflow.",
+                  "published_date": ""
+                }
+              ]
+            }
+          ]
+        },
+        "Beacon": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Beacon fictional web",
+                  "url": "https://example.test/beacon/web",
+                  "content": "Beacon offers a fictional web audit workflow.",
+                  "published_date": ""
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Beacon fictional news_intent",
+                  "url": "https://example.test/beacon/news_intent",
+                  "content": "Beacon offers a fictional news_intent audit workflow.",
+                  "published_date": ""
+                }
+              ]
+            }
+          ]
+        },
+        "Cobalt": {
+          "web": [
+            {
+              "results": [
+                {
+                  "title": "Cobalt fictional web",
+                  "url": "https://example.test/cobalt/web",
+                  "content": "Cobalt offers a fictional web audit workflow.",
+                  "published_date": ""
+                }
+              ]
+            }
+          ],
+          "news_intent": [
+            {
+              "results": [
+                {
+                  "title": "Cobalt fictional news_intent",
+                  "url": "https://example.test/cobalt/news_intent",
+                  "content": "Cobalt offers a fictional news_intent audit workflow.",
+                  "published_date": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "status": "partial",
+    "reports": 3
+  },
+  {
+    "id": "failed",
+    "request": {
+      "competitors": [
+        "Acorn",
+        "Beacon",
+        "Cobalt"
+      ],
+      "responses": {
+        "Acorn": {
+          "web": [
+            {
+              "error": "timeout"
+            }
+          ],
+          "news_intent": [
+            {
+              "error": "timeout"
+            }
+          ]
+        },
+        "Beacon": {
+          "web": [
+            {
+              "error": "timeout"
+            }
+          ],
+          "news_intent": [
+            {
+              "error": "timeout"
+            }
+          ]
+        },
+        "Cobalt": {
+          "web": [
+            {
+              "error": "timeout"
+            }
+          ],
+          "news_intent": [
+            {
+              "error": "timeout"
+            }
+          ]
+        }
+      }
+    },
+    "status": "partial",
+    "reports": 3
+  },
+  {
+    "id": "malformed",
+    "request": {
+      "competitors": [
+        "Acorn",
+        "Beacon",
+        "Cobalt"
+      ],
+      "responses": {
+        "Acorn": {
+          "web": [
+            {
+              "bad": "shape"
+            }
+          ],
+          "news_intent": [
+            {
+              "bad": "shape"
+            }
+          ]
+        },
+        "Beacon": {
+          "web": [
+            {
+              "bad": "shape"
+            }
+          ],
+          "news_intent": [
+            {
+              "bad": "shape"
+            }
+          ]
+        },
+        "Cobalt": {
+          "web": [
+            {
+              "bad": "shape"
+            }
+          ],
+          "news_intent": [
+            {
+              "bad": "shape"
+            }
+          ]
+        }
+      }
+    },
+    "status": "partial",
+    "reports": 3
+  },
+  {
+    "id": "duplicate-queue",
+    "request": {
+      "competitors": [
+        "Acorn",
+        "acorn"
+      ],
+      "responses": {}
+    },
+    "status": "rejected",
+    "reports": 0
+  }
+]
